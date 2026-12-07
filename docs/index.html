@@ -49,7 +49,7 @@
   .place::after { content: ""; position: absolute; right: 14px; top: 50%; width: 6px; height: 6px; border: solid var(--dim); border-width: 0 2px 2px 0; transform: translateY(-70%) rotate(45deg); pointer-events: none; }
 
   main { max-width: 960px; margin: auto; padding: 20px 16px 140px; }
-  h1 { font-size: 28px; letter-spacing: -0.03em; margin: 4px 0 18px; }
+  h1, .h1 { font-size: 28px; letter-spacing: -0.03em; margin: 4px 0 18px; }
   .dim { color: var(--dim); }
 
   .movies { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 16px; }
@@ -97,7 +97,7 @@
   .note { color: #5c6273; font-size: 12px; margin-top: 18px; }
   .note a { color: inherit; }
   .about { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; max-width: 640px; }
-  .about h2 { color: var(--text); font-size: 18px; letter-spacing: -0.01em; margin: 0 0 8px; }
+  .about h1 { color: var(--text); font-size: 18px; letter-spacing: -0.01em; margin: 0 0 8px; }
   .about p { margin: 0 0 10px; }
   .about a { color: var(--text); }
 
@@ -161,7 +161,7 @@
 
 <main>
   <section id="p-movies">
-    <h1>Now playing</h1>
+    <h2 class="h1">Now playing</h2>
     <div class="movies" id="movies"></div>
   </section>
 
@@ -183,7 +183,7 @@
   <p class="note">Demo with made-up movies, theatres and sold seats. Room sizes are typical, not measured. Not affiliated with any cinema chain. <a href="https://github.com/alireza12t/seatsight">Open source</a></p>
 
   <section class="about" aria-labelledby="about-h">
-    <h2 id="about-h">SeatSight: a 3D seat preview for cinema seat maps</h2>
+    <h1 id="about-h">SeatSight: a 3D seat preview for cinema seat maps</h1>
     <p>Pick a movie and a showtime, then tap any seat on the seat map. SeatSight flies the camera into that seat and shows the screen the way you would see it, for IMAX, UltraAVX, Regular and VIP auditoriums. It also scores every seat and can pick the best one still open.</p>
     <p>It's free and open source under the MIT license, for the web and iPhone. There's no server and no 3D library: the renderer is written by hand, in Canvas2D on the web and SwiftUI Canvas on iOS, and the web app is about 48 KB. Cinema chains already have the room data, so it can drop into any booking app.</p>
     <p><a href="https://github.com/alireza12t/seatsight">Code on GitHub</a> · <a href="https://youtu.be/xLEtWH8cA_4">How I built it (video)</a> · <a href="https://youtube.com/shorts/A0X7a8VpUZw">The Short</a> · <a href="https://medium.com/@devmvrick/why-doesnt-any-movie-app-show-you-the-view-from-your-seat-224d0d697a48">The Medium article</a> · <a href="https://news.ycombinator.com/item?id=50426196">Show HN</a></p>
