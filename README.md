@@ -148,6 +148,17 @@ PLAN.md          roadmap and open items
 
 Ideas and pull requests are welcome. Open an issue with the auditorium you'd like to see.
 
+## Similar tools
+
+Other projects with a similar idea, checked on 2026-12-06:
+
+- [CinemaView](https://cinemaview.in): a free online cinema seat simulator with IMAX, Dolby Cinema, ScreenX and 4DX rooms.
+- [seats.movie](https://seats.movie): a 3D seat view that checks shows in your city for the best free seats.
+- Seats Movie: an Android app that finds free seats and shows the 3D view.
+- [seatviewer.io](https://seatviewer.io): upload a seat chart and see it in 3D.
+
+They're tools you go to on the side. SeatSight is meant to sit inside a cinema's own seat map, with MIT licensed code, no server and no 3D library.
+
 ## How it was made
 
 Built by [Alireza Toghiani](https://github.com/alireza12t) with **Claude** (Anthropic's AI, Claude Opus 5.5 in Claude Code) as a coding partner. Claude helped with the research on screen formats and viewing standards, wrote much of the 3D renderer, the seat scoring, the web app and the SwiftUI app, and produced the videos with the Foldline kit. The idea, the product calls and the direction are Alireza's.

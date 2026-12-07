@@ -1,0 +1,16 @@
+# SeatSight
+
+> Free, open source 3D seat preview for cinema seat maps. Tap a seat and see the screen from it, for IMAX, UltraAVX, Regular and VIP auditoriums. Web and iPhone, MIT license.
+
+- What it does: pick a movie and showtime, tap a seat on the seat map, and the camera flies into that seat to show the screen at its real size and format. It scores every seat and can pick the best open one.
+- How: no server and no 3D library. The renderer is hand written, in Canvas2D on the web and SwiftUI Canvas on iOS. The web app is about 48 KB with zero dependencies.
+- For cinema chains and booking apps: they already have the room data. The room format is documented in the README.
+- The demo uses made-up movies, theatres and sold seats. Room sizes are typical, not measured. Not affiliated with any cinema chain.
+- Made by Alireza Toghiani (DevMvRick), a senior iOS engineer in Montreal.
+
+## Links
+- [Live demo](https://alireza12t.github.io/seatsight/)
+- [Code on GitHub](https://github.com/alireza12t/seatsight)
+- [How I built it, YouTube](https://youtu.be/xLEtWH8cA_4)
+- [Medium article](https://medium.com/@devmvrick/why-doesnt-any-movie-app-show-you-the-view-from-your-seat-224d0d697a48)
+- [Show HN](https://news.ycombinator.com/item?id=50426196)
